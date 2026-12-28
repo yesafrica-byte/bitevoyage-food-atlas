@@ -1,0 +1,27 @@
+#bv-food-atlas{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Noto Sans KR","Malgun Gothic",sans-serif;color:#26392f;line-height:1.65;max-width:1120px;margin:0 auto;word-break:keep-all;overflow-wrap:anywhere}
+#bv-food-atlas *{box-sizing:border-box}
+#bv-food-atlas a{color:#2b674c;text-decoration:none}
+#bv-food-atlas .fa-cover{width:100%;height:auto;display:block;border-radius:18px;object-fit:cover;margin:0 auto 14px}
+#bv-food-atlas .fa-hero,#bv-food-atlas .fa-section{background:#fffdf8;border:1px solid #e0dfd0;border-radius:16px;padding:clamp(15px,3vw,24px);margin:14px 0}
+#bv-food-atlas h2,#bv-food-atlas h3{color:#304d3d;font-weight:850;letter-spacing:-.035em;line-height:1.3;margin:0 0 10px}
+#bv-food-atlas h2{font-size:clamp(22px,4.2vw,32px)}#bv-food-atlas h3{font-size:21px}
+#bv-food-atlas p{margin:8px 0;font-size:15px;color:#415d6a}
+#bv-food-atlas .fa-pills{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 2px}
+#bv-food-atlas .fa-pill{display:inline-flex;justify-content:center;align-items:center;border:1px solid #cbdedf;border-radius:999px;padding:10px 17px;background:linear-gradient(#fff,#eef7f6);color:#164b55;font-size:14px;font-weight:800;text-align:center;min-height:44px;box-shadow:0 2px 0 #c7dbd9;max-width:100%}
+#bv-food-atlas .fa-primary{background:linear-gradient(135deg,#168e96,#086674);color:#fff;border-color:#08747c;box-shadow:0 2px 0 #064c57}
+#bv-food-atlas .fa-ad{margin:32px 0;padding:8px 0 18px;text-align:center;min-height:100px;overflow:hidden}
+#bv-food-atlas .fa-adlabel{font-size:10px;letter-spacing:.10em;color:#6d7d84;margin-bottom:8px}
+#bv-food-atlas #food-atlas{margin:32px 0;scroll-margin-top:12px;overflow:hidden;border:1px solid #cbdfe1;border-radius:17px;background:#f2f7f7}
+#bv-food-atlas .fa-framehead{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;background:#284e41;color:#fff;padding:12px 15px;font-size:14px}
+#bv-food-atlas .fa-framehead a{color:#b7eee4;font-size:13px;font-weight:750}
+#bv-food-atlas #fa-frame{display:block;width:100%;height:2800px;min-height:420px;max-width:100%;border:0;background:#f2f7f7;overflow:auto}
+#bv-food-atlas #fa-load{padding:12px;margin:0;font-size:13px}
+#bv-food-atlas #fa-load[hidden]{display:none!important}
+#bv-food-atlas .fa-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:12px 0 0}
+#bv-food-atlas .fa-card{border:1px solid #d2e4e5;background:white;border-radius:13px;padding:13px;display:block;color:#1b555f;font-weight:800;line-height:1.4;min-width:0}
+#bv-food-atlas .fa-card small{font-weight:500;color:#607985;font-size:12px;display:block;margin-top:4px}
+#bv-food-atlas table{width:100%;border-collapse:collapse;background:#fff;font-size:13px;margin:12px 0;table-layout:auto}
+#bv-food-atlas th,#bv-food-atlas td{padding:8px;border:1px solid #dce7e8;text-align:left}#bv-food-atlas th{background:#e6f3f1;color:#304d3d}
+#bv-food-atlas details{border-bottom:1px solid #dce7e8;padding:9px 0}#bv-food-atlas summary{cursor:pointer;font-weight:750}
+#bv-food-atlas .fa-source{font-size:12px;color:#586e75}
+@media(max-width:480px){#bv-food-atlas .fa-pills{gap:6px}#bv-food-atlas .fa-pill{font-size:12px;padding:9px 12px;flex:1 1 auto}#bv-food-atlas .fa-section,#bv-food-atlas .fa-hero{padding:14px}#bv-food-atlas h3{font-size:19px}#bv-food-atlas .fa-card{font-size:13px;padding:10px}#bv-food-atlas .fa-framehead{font-size:12px;padding:10px}#bv-food-atlas .fa-ad{margin:28px 0}}

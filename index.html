@@ -1,0 +1,26 @@
+<!doctype html><html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#2b5548"><meta name="description" content="세계 46개국 60개 대표 음식과 여행 미식 문화를 취향별로 탐색하고 나만의 버킷리스트를 만드세요.">
+<title>WORLD FOOD ATLAS · 세계 미식 여행 | BiteVoyage</title><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><link rel="stylesheet" href="style.css?v=1.0.0">
+<script defer src="config.js?v=1.0.0"></script><script defer src="data.js?v=1.0.0"></script><script defer src="engine.js?v=1.0.0"></script><script defer src="app.js?v=1.0.0"></script>
+</head><body><div id="app">
+<header class="brand"><div class="brandmark" aria-hidden="true">✧</div><div><strong>WORLD FOOD <em>ATLAS</em></strong><small>BITEVOYAGE · TASTE THE WORLD</small></div><a class="mini" href="install.html" target="_blank" rel="noopener">설치 ↗</a></header>
+<main>
+<section class="hero"><div><span class="tag">46개국 · 60가지 맛</span><h1>세계의 맛을 여행하세요.</h1><p>여행지에서 꼭 만나고 싶은 음식을 찾아<br>나만의 미식 버킷리스트에 담아 보세요.</p><a class="pill gold" href="#explore">세계 음식 탐색 ↓</a></div></section>
+<section class="statbar" aria-label="나의 미식 기록"><div><span>먹고 싶은 음식</span><b id="saved-count">0</b></div><div><span>먹어본 음식</span><b id="tried-count">0 / 60</b></div><div><span>맛본 나라</span><b id="country-count">0 / 46</b></div><div><span>미식 지역</span><b id="region-count">0 / 5</b></div></section>
+<section class="panel daily" aria-label="오늘의 미식">
+<div id="daily-card"></div>
+</section>
+<section id="explore" class="panel">
+<div class="section-head"><div><h2>세계 음식 탐색</h2><p>지역·나라·음식 종류·맛을 선택해 취향에 맞는 음식을 찾아보세요.</p></div><button type="button" id="reset" class="pill small">초기화</button></div>
+<nav class="view-tabs" aria-label="음식 보기"><button data-view="all" class="pill" type="button">전체 음식</button><button data-view="saved" class="pill" type="button">♡ 먹고 싶어요</button><button data-view="tried" class="pill" type="button">✓ 먹어봤어요</button></nav>
+<div class="regions" id="region-buttons" aria-label="지역 선택"></div>
+<div class="filters"><label>나라<select id="country"><option value="all">전체 나라</option></select></label><label>음식 종류<select id="type"><option value="all">전체 종류</option></select></label><label>맛 취향<select id="taste"><option value="all">모든 맛</option></select></label><label class="search-label">음식·재료 검색<input id="search" type="search" maxlength="100" placeholder="예: 일본, 쌀국수, 바질"></label></div>
+<div class="randomrow"><button type="button" class="pill gold wide" id="random">🎲 취향에 맞는 음식 뽑기</button><span class="note" id="matched">60개 음식</span></div>
+<div id="detail" class="detail-wrap" hidden aria-live="polite"></div>
+<div id="food-grid" class="food-grid" aria-live="polite"></div><div id="pagination" class="pagination"></div>
+</section>
+<section id="wishlist" class="panel wishlist"><div class="section-head"><div><h2>나의 미식 버킷리스트</h2><p>먹고 싶은 음식을 나라별로 정리하고 여행 계획에 활용하세요.</p></div><button id="copy-list" class="pill small" type="button">목록 복사</button></div><div id="wish-groups"></div><div id="list-feedback" role="status"></div><div class="region-track" id="region-track"></div><p id="storage-note" class="note">기록은 현재 브라우저에 저장됩니다.</p></section>
+<section class="panel"><div class="section-head"><div><h2>맛을 찾았다면, 여행을 준비해 보세요</h2><p>미식·여행·일정을 연결하는 BiteVoyage 도구입니다.</p></div></div><div class="tool-grid"><a href="https://www.bitevoyage.com/2026/12/travel-window-holiday-leave-planner.html#travel-window" target="_blank" rel="noopener">황금연휴·연차 여행 계산기 ↗</a><a href="https://www.bitevoyage.com/2026/12/world-voyage-quest-geography-travel-quiz.html#voyage-quest" target="_blank" rel="noopener">세계여행 미스터리 ↗</a><a href="https://www.bitevoyage.com/2025/07/global-random-travel-picker.html" target="_blank" rel="noopener">해외 랜덤 여행지 ↗</a><a href="https://www.bitevoyage.com/2025/07/korea-random-travel-picker-map-version.html" target="_blank" rel="noopener">전국 랜덤 여행지 ↗</a><a href="https://www.bitevoyage.com/2025/10/couple-date-random-course-generator-korea.html" target="_blank" rel="noopener">커플 데이트 코스 ↗</a><a href="https://www.bitevoyage.com/2026/06/travel-budget-calculator.html" target="_blank" rel="noopener">여행 경비 계산기 ↗</a></div></section>
+<section class="panel notes"><details><summary>이용 방법 · 음식 정보 안내</summary><p>WORLD FOOD ATLAS의 60개 음식은 대표적인 여행 식문화와 연결한 편집 목록입니다. 여러 나라가 공유하는 음식도 있으며 국가별 분류는 독점적 기원을 뜻하지 않습니다. 튀르키예는 아시아권, 아메리카는 남북미를 합쳐 분류합니다.</p><p>맛 분류와 주요 재료는 일반적인 예시이며 요리 방식, 양념, 재료는 식당이나 가정·지역별로 달라집니다. 알레르기·식단·종교적 요구 사항은 반드시 실제 제공자에게 확인하세요. 실제 메뉴, 가격, 영업시간, 예약 가능성을 조회하지 않습니다.</p><p>음식 이미지는 AI로 제작한 시각적 예시로 실제 식당 사진이 아닙니다. 기록은 기기 및 브라우저의 저장 허용 여부에 따라 달라집니다.</p><p>음식 문화 참고: <a href="https://ich.unesco.org/en/lists" target="_blank" rel="noopener noreferrer">UNESCO 무형문화유산 목록</a> · <a href="https://www.visitsingapore.com/ko_kr/things-to-do/dining/local-food-and-drinks/" target="_blank" rel="noopener noreferrer">싱가포르 관광청 음식 안내</a></p></details></section>
+</main><footer><span>© BiteVoyage · WORLD FOOD ATLAS V1.0</span><a id="return-blog" href="https://www.bitevoyage.com/" target="_blank" rel="noopener">BiteVoyage ↗</a><a href="install.html" target="_blank" rel="noopener">홈 화면 설치 ↗</a></footer></div>
+<noscript>JavaScript를 활성화하면 세계 음식 탐색을 이용할 수 있습니다.</noscript></body></html>

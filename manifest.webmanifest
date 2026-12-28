@@ -1,0 +1,32 @@
+{
+  "name": "BiteVoyage WORLD FOOD ATLAS · 세계 미식 여행",
+  "short_name": "Food Atlas",
+  "id": "./",
+  "start_url": "./launch.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f9f7ee",
+  "theme_color": "#284e41",
+  "lang": "ko",
+  "description": "세계 46개국 60가지 맛, 나만의 미식 버킷리스트",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
